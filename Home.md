@@ -1,33 +1,47 @@
 <html><head></head><body><h1>🥗 프레시키퍼(FreshKeeper) - 제품 위키</h1>
 <h2>📋 목차</h2>
-<a href="#제품-개요">제품 개요</a>
-<a href="#핵심-문제-정의">핵심 문제 정의</a>
 
-[타겟 사용자](#타겟-사용자)
-[핵심 기능](#핵심-기능)
-[기술 스택](#기술-스택)
-[개발 로드맵](#개발-로드맵)
-[데이터 모델](#데이터-모델)
-[성공 지표](#성공-지표)
+<ul>
+<li><a href="#제품-개요">제품 개요</a></li>
+<li><a href="#핵심-문제-정의">핵심 문제 정의</a></li>
+<li><a href="#타겟-사용자">타겟 사용자</a></li>
+<li><a href="#핵심-기능">핵심 기능</a></li>
+<li><a href="#기술-스택">기술 스택</a></li>
+<li><a href="#개발-로드맵">개발 로드맵</a></li>
+<li><a href="#데이터-모델">데이터 모델</a></li>
+<li><a href="#성공-지표">성공 지표</a></li>
+</ul>
+
 <hr>
+
 <h2 id="제품-개요">제품 개요</h2>
 <p><strong>프레시키퍼</strong>는 가정의 식품 낭비를 줄이기 위한 스마트 냉장고 관리 앱입니다. 특히 냉동실 깊숙이 잊혀진 식품들을 효과적으로 관리하여, 가족 구성원 모두가 함께 제로 웨이스트를 실천할 수 있도록 돕습니다.</p>
+
 <h3>🎯 비전</h3>
+
 <blockquote>
+
 <p>"모든 가정이 식품 낭비 없는 스마트한 냉장고 관리를 실현하는 세상"</p>
 </blockquote>
+
 <h3>💡 미션</h3>
+
 <ul>
 <li>유통기한 전 적시 알림으로 식품 폐기 제로화</li>
 <li>가족 협업을 통한 효율적인 냉장고 관리</li>
 <li>게이미피케이션으로 재미있는 식품 관리 문화 조성</li>
 </ul>
+
 <hr>
-<h2>핵심 문제 정의</h2>
+
+<h2 id="핵심-문제-정의">핵심 문제 정의</h2>
 <h3>🔍 Problem Statement</h3>
+
 <blockquote>
+
 <p>"냉장고/냉동실 깊숙이 들어간 음식이 잊혀져서 유통기한이 지나 버려지는 문제"</p>
 </blockquote>
+
 <h3>📊 문제 분석</h3>
 
 문제 영역 | 세부 내용 | 영향도
@@ -39,14 +53,18 @@
 
 
 <h3>🎯 정성적 목표</h3>
+
 <ul>
 <li>App Store 4.5★ 이상</li>
 <li>"냉장고 관리가 재밌어졌다" 리뷰 50개</li>
 <li>제로 웨이스트 커뮤니티 파트너십 3개</li>
 </ul>
+
 <hr>
+
 <h2>수익 모델 (Future)</h2>
 <h3>💰 Premium 기능</h3>
+
 <ul>
 <li>무제한 가족 구성원 (무료: 4명)</li>
 <li>AI 사진 인식</li>
@@ -54,14 +72,19 @@
 <li>광고 제거</li>
 <li>클라우드 백업</li>
 </ul>
+
 <h3>🤝 파트너십</h3>
+
 <ul>
 <li>마트 할인 쿠폰 연동</li>
 <li>밀키트 브랜드 제휴</li>
 <li>음식물 처리기 업체 협업</li>
 </ul>
+
 <hr>
+
 <h2>연락처</h2>
+
 <ul>
 <li><strong>Product Owner</strong>: [이름]</li>
 <li><strong>Tech Lead</strong>: [이름]</li>
@@ -69,7 +92,9 @@
 <li><strong>Repository</strong>: github.com/[org]/freshkeeper</li>
 <li><strong>Slack</strong>: #freshkeeper-dev</li>
 </ul>
+
 <hr>
+
 <p><em>Last Updated: 2024-01-21</em></p></body></html># 🥗 프레시키퍼(FreshKeeper) - 제품 위키
 
 ## 📋 목차
