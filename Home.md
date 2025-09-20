@@ -1,15 +1,13 @@
 <html><head></head><body><h1>🥗 프레시키퍼(FreshKeeper) - 제품 위키</h1>
 <h2>📋 목차</h2>
-<ul>
-<li><a href="https://claude.ai/chat/9de89eca-589c-463e-b805-41ce6ad8f2d8#%EC%A0%9C%ED%92%88-%EA%B0%9C%EC%9A%94">제품 개요</a></li>
-<li><a href="https://claude.ai/chat/9de89eca-589c-463e-b805-41ce6ad8f2d8#%ED%95%B5%EC%8B%AC-%EB%AC%B8%EC%A0%9C-%EC%A0%95%EC%9D%98">핵심 문제 정의</a></li>
-<li><a href="https://claude.ai/chat/9de89eca-589c-463e-b805-41ce6ad8f2d8#%ED%83%80%EA%B2%9F-%EC%82%AC%EC%9A%A9%EC%9E%90">타겟 사용자</a></li>
-<li><a href="https://claude.ai/chat/9de89eca-589c-463e-b805-41ce6ad8f2d8#%ED%95%B5%EC%8B%AC-%EA%B8%B0%EB%8A%A5">핵심 기능</a></li>
-<li><a href="https://claude.ai/chat/9de89eca-589c-463e-b805-41ce6ad8f2d8#%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">기술 스택</a></li>
-<li><a href="https://claude.ai/chat/9de89eca-589c-463e-b805-41ce6ad8f2d8#%EA%B0%9C%EB%B0%9C-%EB%A1%9C%EB%93%9C%EB%A7%B5">개발 로드맵</a></li>
-<li><a href="https://claude.ai/chat/9de89eca-589c-463e-b805-41ce6ad8f2d8#%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8D%B8">데이터 모델</a></li>
-<li><a href="https://claude.ai/chat/9de89eca-589c-463e-b805-41ce6ad8f2d8#%EC%84%B1%EA%B3%B5-%EC%A7%80%ED%91%9C">성공 지표</a></li>
-</ul>
+[제품 개요](#제품-개요)
+[핵심 문제 정의](#핵심-문제-정의)
+[타겟 사용자](#타겟-사용자)
+[핵심 기능](#핵심-기능)
+[기술 스택](#기술-스택)
+[개발 로드맵](#개발-로드맵)
+[데이터 모델](#데이터-모델)
+[성공 지표](#성공-지표)
 <hr>
 <h2>제품 개요</h2>
 <p><strong>프레시키퍼</strong>는 가정의 식품 낭비를 줄이기 위한 스마트 냉장고 관리 앱입니다. 특히 냉동실 깊숙이 잊혀진 식품들을 효과적으로 관리하여, 가족 구성원 모두가 함께 제로 웨이스트를 실천할 수 있도록 돕습니다.</p>
