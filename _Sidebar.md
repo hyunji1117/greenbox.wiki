@@ -1,4 +1,7 @@
-## [[Home]]
+## 🏠 홈
+[[Home]]  
+↳ [빠른 피드백 보내기](https://forms.gle/ui9bXEJqiyYgTcki7)
+→ [빠른 피드백 보내기](https://forms.gle/ui9bXEJqiyYgTcki7)
 
 ## 📋 시작하기
 - [[프로젝트 초기 설정|프로젝트-초기-설정]]
